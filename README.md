@@ -1,1 +1,1 @@
-repository for advance machine learning activities.
+All about Advanced Machine Learning ദ്ദി╥ ᴗ ╥)
